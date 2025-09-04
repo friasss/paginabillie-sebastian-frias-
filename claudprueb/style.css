@@ -1,0 +1,117 @@
+/* Paleta inspirada en el álbum HMHAS */
+:root {
+    --fondo: #0d1b2a;
+    --primario: #1b263b;
+    --secundario: #415a77;
+    --acento: #78c0e0;
+    --texto: #e0e1dd;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+  }
+  
+  header {
+    background: linear-gradient(to right, var(--primario), var(--secundario));
+    padding: 2rem;
+    text-align: center;
+    color: var(--acento);
+  }
+  
+  header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    letter-spacing: 2px;
+  }
+  
+  nav {
+    margin-top: 1rem;
+  }
+  
+  nav a {
+    color: var(--texto);
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  nav a:hover {
+    color: var(--acento);
+  }
+  
+  section {
+    padding: 3rem 2rem;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  .about {
+    text-align: center;
+  }
+  
+  .about img {
+    max-width: 300px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 3px solid var(--acento);
+  }
+  
+  .album {
+    background-color: var(--primario);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  }
+  
+  .album h2 {
+    color: var(--acento);
+    text-align: center;
+  }
+  
+  .album p {
+    text-align: center;
+  }
+
+  .album img {
+    width: 190px;
+    border-radius: 10%;
+  }
+
+  .yo {
+    display: flex;
+    justify-content: center; /* centra las imágenes horizontalmente */
+    gap: 20px; /* espacio entre imágenes */
+    margin-top: 20px;
+  }
+  
+  
+  footer {
+    background: var(--secundario);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #bbb;
+  }
+  
+  /* Botón estilo Billie */
+  .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--acento);
+    color: var(--fondo);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+  }
+  
+  
+  .btn:hover {
+    background-color: #a8e1ff;
+  }
+  
